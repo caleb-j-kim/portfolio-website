@@ -13,6 +13,15 @@ export default function Projects() {
 
   const projects = [
     {
+      title: "Forgetting as Adaptation",
+      date: "October - November 2026",
+      details: [{ label: "Technologies Used", value: "Python 3.12, Sentence-Transformers (all-MiniLM-L6-v2), Hugging Face, TF-IDF, pytest, Claude, ACT-R Base-Level Activation, Cosine Similarity, Top-k Retrieval, Synthetic Scenario Generation, Grid Search Tuning, Bootstrap Confidence Intervals, Paired Hypothesis Testing, & Log-Log Slope Analysis" }],
+      summary: "Tested whether ACT-R base-level activation improves AI agent memory retrieval, raising the top-3 hit rate from 50% to 83% when information was reused with humanlike recency and frequency patterns, with no gain otherwise.",
+      description: "Forgetting as Adaptation is my term project for Georgia Tech's CS 6795 Cognitive Science course, where I tested whether an idea from human memory research could help an AI agent recall the right information. A common way for agents to recall past information is similarity search, but human memory also favors information that was used recently and often. The ACT-R cognitive architecture models this with base-level activation, so I added that score to similarity-based retrieval and compared it against similarity alone. I built a catalog of 72 project facts and asked questions that matched six facts equally well, which meant similarity alone couldn't tell which one was needed. I then ran both retrievers in two simulated environments: a structured one where information was reused with the recency and frequency patterns Anderson and Schooler found in real-world data, and a uniform one where every fact was equally likely to be needed. Across 120 test scenarios, activation raised the top-3 hit rate from 50% to 83% in the structured environment and made no difference in the uniform one. In a demo, I gave each retriever's top three memories to Claude, which named the wrong project with similarity alone and the right one with activation. This project taught me that forgetting can be useful, but only when the environment rewards it, and it made me want to go deeper into cognitive architectures like ACT-R.",
+      image: "/images/ForgettingAsAdaptation.png",
+      link: { href: "/papers/ForgettingAsAdaptation.pdf", label: "Read the Paper" }
+    },
+    {
       title: "ApplyIQ",
       date: "July - October 2026",
       details: [{ label: "Technologies Used", value: "Java 21, Spring Boot 4.1 (Web MVC, Data JPA / Hibernate, Security, Validation), Maven, JJWT, Jackson, Lombok, Apache PDFBox, Apache POI, React 19, TypeScript, Vite, React Router, Tailwind CSS, shadcn, Base UI, Recharts, Three.js, React Three Fiber, Anthropic Claude API, Python, Scikit-Learn, NumPy, Gmail API, Google OAuth 2.0, PostgreSQL, AWS S3, Docker, Docker Compose, Render, Vercel, GitHub Actions, JUnit, & Postman" }],
@@ -28,7 +37,7 @@ export default function Projects() {
       summary: "Used HMM-labeled market regimes and LSTM/GRU sequence models to forecast bull, calm, high-volatility, and bear market states from ETF and VIX data.",
       description: "Market Regime Forecasting is a deep learning project where my team and I used weekly ETF and VIX market data to forecast financial market regimes such as bull trends, calm ranges, high-volatility chop, and bear risk-off periods. Since these regimes aren't directly labeled in normal financial datasets, we used a Hidden Markov Model to create the regime labels and then converted the data into rolling time windows for our LSTM and GRU sequence models. My main contribution was implementing and analyzing the baseline machine learning models, which we used to determine whether our deep learning models were actually improving on simpler approaches. Although the recurrent models outperformed the majority-class baseline, they were not able to beat the previous-week regime baseline, which showed us that the HMM-generated regimes were highly persistent from week to week. I'm proud of this project because it taught me that deep learning isn't always about beating every baseline, but about understanding what structure exists in the data and being honest about what a model can and cannot learn.",
       image: "/images/MarketRegimeForecasting.png",
-      link: ""
+      link: { href: "/papers/MarketRegimeForecasting.pdf", label: "Read the Paper" }
     },
     {
       title: "Tomorrow's Weather",
